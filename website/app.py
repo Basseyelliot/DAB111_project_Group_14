@@ -8,7 +8,7 @@ db_path = base_path / db_name
 print(db_path)
 
 app = Flask(__name__)
-
+# Define routes for the Flask application
 @app.route("/")
 def index():
     return render_template(
